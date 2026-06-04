@@ -13,7 +13,7 @@ Makefile
 *.code-workspace
 *.idea
 
-build
+build/
 ixy-fwd
 ixy-pktgen
 *.o
